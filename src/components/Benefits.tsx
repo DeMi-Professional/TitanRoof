@@ -29,7 +29,7 @@ export default function Benefits() {
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-stone-900 mb-4">
-            De ce să alegi Acoperișuri Premium?
+            De ce să alegi Grand Roof?
           </h2>
           <p className="text-xl text-stone-600 max-w-2xl mx-auto">
             Calitate superioară, transparență totală și rezultate garantate

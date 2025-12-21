@@ -46,7 +46,7 @@ export default function ContactForm() {
 
               <div className="space-y-6">
                 <a
-                  href="tel:+40721234567"
+                  href="tel:+40746541355"
                   className="flex items-start gap-4 hover:text-orange-500 transition-colors duration-300"
                 >
                   <div className="w-12 h-12 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
@@ -54,13 +54,13 @@ export default function ContactForm() {
                   </div>
                   <div>
                     <div className="font-semibold mb-1">Telefon</div>
-                    <div className="text-stone-300">0721 234 567</div>
-                    <div className="text-sm text-stone-400">Luni - Vineri: 08:00 - 18:00</div>
+                    <div className="text-stone-300">0746 541 355</div>
+                    <div className="text-sm text-stone-400">Luni - Vineri: 08:00 - 19:00</div>
                   </div>
                 </a>
 
                 <a
-                  href="mailto:contact@acoperisuri-premium.ro"
+                  href="mailto:office@grandroof.ro"
                   className="flex items-start gap-4 hover:text-orange-500 transition-colors duration-300"
                 >
                   <div className="w-12 h-12 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
@@ -68,7 +68,7 @@ export default function ContactForm() {
                   </div>
                   <div>
                     <div className="font-semibold mb-1">Email</div>
-                    <div className="text-stone-300">contact@acoperisuri-premium.ro</div>
+                    <div className="text-stone-300">office@grandroof.ro</div>
                     <div className="text-sm text-stone-400">Răspundem în 24h</div>
                   </div>
                 </a>
@@ -79,8 +79,8 @@ export default function ContactForm() {
                   </div>
                   <div>
                     <div className="font-semibold mb-1">Sediu</div>
-                    <div className="text-stone-300">Str. Constructorilor nr. 45</div>
-                    <div className="text-stone-300">București, Sector 3</div>
+                    <div className="text-stone-300">Mărgeanului nr. 7 , 430014</div>
+                    <div className="text-stone-300">Satu Mare · Maramureș · Sălaj</div>
                   </div>
                 </div>
               </div>
@@ -88,10 +88,10 @@ export default function ContactForm() {
 
             <div className="bg-orange-100 border-l-4 border-orange-500 p-6 rounded-lg">
               <p className="text-stone-900 font-semibold mb-2">
-                Program vizită la sediu
+                Program vizită la teren
               </p>
               <p className="text-stone-700">
-                Poți veni la sediul nostru pentru consultanță gratuită.
+                Putem veni la casa ta pentru consultanță gratuită.
                 Te rugăm să programezi întâlnirea telefonic în prealabil.
               </p>
             </div>

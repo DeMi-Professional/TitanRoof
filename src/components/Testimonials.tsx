@@ -5,7 +5,7 @@ const testimonials = [
     name: 'Maria Popescu',
     location: 'București',
     rating: 5,
-    text: 'Am renovat acoperișul casei cu ajutorul echipei de la Acoperișuri Premium și sunt extrem de mulțumită! Lucrare rapidă, curată și la un preț corect. Recomand cu încredere!',
+    text: 'Am renovat acoperișul casei cu ajutorul echipei de la Grand Roof și sunt extrem de mulțumită! Lucrare rapidă, curată și la un preț corect. Recomand cu încredere!',
   },
   {
     name: 'Ion Marinescu',
@@ -17,7 +17,7 @@ const testimonials = [
     name: 'Elena Dumitrescu',
     location: 'Brașov',
     rating: 5,
-    text: 'După 3 oferte primite, am ales Acoperișuri Premium pentru raportul calitate-preț. Nu regret! Echipa este serioasă, comunicarea excelentă și rezultatul impecabil.',
+    text: 'După 3 oferte primite, am ales Grand Roof pentru raportul calitate-preț. Nu regret! Echipa este serioasă, comunicarea excelentă și rezultatul impecabil.',
   },
 ];
 

@@ -9,7 +9,7 @@ export default function About() {
             </h2>
             <div className="space-y-4 text-lg text-stone-600 leading-relaxed">
               <p>
-                <strong className="text-stone-900">Acoperișuri Premium</strong> este o companie românească
+                <strong className="text-stone-900">Grand Roof</strong> este o companie românească
                 specializată în montaj, renovare și întreținere acoperișuri pentru case particulare și clădiri comerciale.
               </p>
               <p>

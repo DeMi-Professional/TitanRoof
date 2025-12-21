@@ -19,8 +19,8 @@ const faqs = [
     answer: 'Prețul depinde de: suprafața acoperișului, tipul de material ales, complexitatea construcției (număr de coșuri, lucarne, unghiuri), și starea structurii existente. Oferim evaluare gratuită și detaliem toate costurile în ofertă.',
   },
   {
-    question: 'Lucrați și în afara Bucureștiului?',
-    answer: 'Da, realizăm proiecte în toată România. Pentru proiecte în afara Bucureștiului, se pot aplica costuri suplimentare de deplasare, pe care le comunicăm transparent în ofertă.',
+    question: 'Lucrați și în afara judetului?',
+    answer: 'Da, realizăm proiecte în toată România. Pentru proiecte în afara judetului, se pot aplica costuri suplimentare de deplasare, pe care le comunicăm transparent în ofertă.',
   },
   {
     question: 'Ce se întâmplă dacă vremea nu permite lucrul?',
@@ -95,7 +95,7 @@ export default function FAQ() {
             Nu găsești răspunsul căutat?
           </p>
           <p className="text-stone-700">
-            Contactează-ne telefonic la <a href="tel:+40721234567" className="text-orange-600 hover:text-orange-700 font-semibold">0721 234 567</a> sau
+            Contactează-ne telefonic la <a href="tel:+40746541355" className="text-orange-600 hover:text-orange-700 font-semibold">0746 295 395</a> sau
             completează <a href="#contact" className="text-orange-600 hover:text-orange-700 font-semibold">formularul de contact</a> și
             te vom ajuta cu informațiile necesare.
           </p>

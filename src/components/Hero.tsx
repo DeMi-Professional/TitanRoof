@@ -43,7 +43,7 @@ export default function Hero() {
               className="bg-white/10 backdrop-blur-sm hover:bg-white/20 text-white font-semibold px-8 py-4 rounded-lg text-lg transition-all duration-300 border-2 border-white/30 flex items-center justify-center gap-3"
             >
               <Phone className="w-5 h-5" />
-              0721 234 567
+              0746 541 355
             </a>
           </div>
         </div>

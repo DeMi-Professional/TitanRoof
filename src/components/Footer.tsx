@@ -14,7 +14,7 @@ export default function Footer() {
                   <path d="M12 2L2 7v2h20V7l-10-5zM4 11v9h3v-6h10v6h3v-9H4zm5 9v-4h6v4H9z" />
                 </svg>
               </div>
-              <span className="text-2xl font-bold">Acoperișuri Premium</span>
+              <span className="text-2xl font-bold">Grand Roof</span>
             </div>
             <p className="text-stone-400 leading-relaxed mb-4">
               Soluții complete pentru acoperișuri rezidențiale și comerciale.
@@ -110,23 +110,23 @@ export default function Footer() {
               <li className="flex items-start gap-3">
                 <Phone className="w-5 h-5 text-orange-500 flex-shrink-0 mt-1" />
                 <div>
-                  <a href="tel:+40721234567" className="text-stone-400 hover:text-orange-500 transition-colors duration-300">
-                    0721 234 567
+                  <a href="tel:+40746541355" className="text-stone-400 hover:text-orange-500 transition-colors duration-300">
+                    0746 541 355
                   </a>
-                  <div className="text-sm text-stone-500">Luni - Vineri, 08:00 - 18:00</div>
+                  <div className="text-sm text-stone-500">Luni - Vineri, 08:00 - 19:00</div>
                 </div>
               </li>
               <li className="flex items-start gap-3">
                 <Mail className="w-5 h-5 text-orange-500 flex-shrink-0 mt-1" />
-                <a href="mailto:contact@acoperisuri-premium.ro" className="text-stone-400 hover:text-orange-500 transition-colors duration-300">
-                  contact@acoperisuri-premium.ro
+                <a href="mailto:office@grandroof.ro" className="text-stone-400 hover:text-orange-500 transition-colors duration-300">
+                  office@grandroof.ro
                 </a>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-orange-500 flex-shrink-0 mt-1" />
                 <div className="text-stone-400">
-                  Str. Constructorilor nr. 45<br />
-                  București, Sector 3
+                  Mărgeanului nr. 7 , 430014<br />
+                  Satu Mare · Maramureș · Sălaj
                 </div>
               </li>
             </ul>
